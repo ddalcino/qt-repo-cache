@@ -3635,6 +3635,16 @@
  },
  "QtForPython/": {
   "shiboken6/": {
+   "shiboken6-6.12.1-cp310-abi3-win_arm64.whl": "1.8M",
+   "shiboken6-6.12.1-cp310-abi3-win_amd64.whl": "1.2M",
+   "shiboken6-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "287K",
+   "shiboken6-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "290K",
+   "shiboken6-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "487K",
+   "shiboken6-6.12.1-6.12.1-cp315-cp315-ios_x86_64_simulator.whl": "307K",
+   "shiboken6-6.12.1-6.12.1-cp315-cp315-ios_arm64_simulator.whl": "325K",
+   "shiboken6-6.12.1-6.12.1-cp315-cp315-ios_arm64.whl": "325K",
+   "shiboken6-6.12.1-6.12.1-cp310-abi3-android_x86_64.whl": "300K",
+   "shiboken6-6.12.1-6.12.1-cp310-abi3-android_aarch64.whl": "290K",
    "shiboken6-6.12.0-cp310-abi3-win_arm64.whl": "1.8M",
    "shiboken6-6.12.0-cp310-abi3-win_amd64.whl": "1.2M",
    "shiboken6-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "270K",
@@ -3918,6 +3928,11 @@
    "shiboken6-6.0.0-6.0.0-cp36.cp37.cp38.cp39-abi3-macosx_10_14_x86_64.whl": "924K"
   },
   "shiboken6-generator/": {
+   "shiboken6_generator-6.12.1-cp310-abi3-win_arm64.whl": "26M",
+   "shiboken6_generator-6.12.1-cp310-abi3-win_amd64.whl": "27M",
+   "shiboken6_generator-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "47M",
+   "shiboken6_generator-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "54M",
+   "shiboken6_generator-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "63M",
    "shiboken6_generator-6.12.0-cp310-abi3-win_arm64.whl": "26M",
    "shiboken6_generator-6.12.0-cp310-abi3-win_amd64.whl": "27M",
    "shiboken6_generator-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "47M",
@@ -4700,6 +4715,10 @@
    "shiboken2_generator-5.12.0-5.12.0-cp27-cp27m-macosx_10_12_intel.whl": "25M"
   },
   "pyside6/": {
+   "PySide6-6.12.1-src/": {
+    "pyside-setup-everywhere-src-6.12.1.zip": "22M",
+    "pyside-setup-everywhere-src-6.12.1.tar.xz": "17M"
+   },
    "PySide6-6.12.0-src/": {
     "pyside-setup-everywhere-src-6.12.0.zip": "22M",
     "pyside-setup-everywhere-src-6.12.0.tar.xz": "17M"
@@ -4989,6 +5008,16 @@
     "pyside-setup-opensource-src-6.0.0.zip": "7.3M",
     "pyside-setup-opensource-src-6.0.0.tar.xz": "3.2M"
    },
+   "pyside6-6.12.1-cp310-abi3-win_arm64.whl": "3.6K",
+   "pyside6-6.12.1-cp310-abi3-win_amd64.whl": "3.6K",
+   "pyside6-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "3.0K",
+   "pyside6-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "3.0K",
+   "pyside6-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "3.0K",
+   "pyside6-6.12.1-6.12.1-cp315-cp315-ios_x86_64_simulator.whl": "167M",
+   "pyside6-6.12.1-6.12.1-cp315-cp315-ios_arm64_simulator.whl": "170M",
+   "pyside6-6.12.1-6.12.1-cp315-cp315-ios_arm64.whl": "170M",
+   "pyside6-6.12.1-6.12.1-cp310-abi3-android_x86_64.whl": "85M",
+   "pyside6-6.12.1-6.12.1-cp310-abi3-android_aarch64.whl": "86M",
    "pyside6-6.12.0-cp310-abi3-win_arm64.whl": "550K",
    "pyside6-6.12.0-cp310-abi3-win_amd64.whl": "565K",
    "pyside6-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "564K",
@@ -5271,8 +5300,19 @@
    "PySide6-6.0.0-6.0.0-cp36.cp37.cp38.cp39-abi3-manylinux1_x86_64.whl": "163M",
    "PySide6-6.0.0-6.0.0-cp36.cp37.cp38.cp39-abi3-macosx_10_14_x86_64.whl": "43M"
   },
-  "pyside6-webengine/": {},
+  "pyside6-webengine/": {
+   "pyside6_webengine-6.12.1.140-cp310-abi3-win_arm64.whl": "71K",
+   "pyside6_webengine-6.12.1.140-cp310-abi3-win_amd64.whl": "126M",
+   "pyside6_webengine-6.12.1.140-cp310-abi3-manylinux_2_39_aarch64.whl": "109M",
+   "pyside6_webengine-6.12.1.140-cp310-abi3-manylinux_2_34_x86_64.whl": "112M",
+   "pyside6_webengine-6.12.1.140-cp310-abi3-macosx_14_0_universal2.whl": "239M"
+  },
   "pyside6-pdf/": {
+   "pyside6_pdf-6.12.1.140-cp310-abi3-win_arm64.whl": "2.6M",
+   "pyside6_pdf-6.12.1.140-cp310-abi3-win_amd64.whl": "2.8M",
+   "pyside6_pdf-6.12.1.140-cp310-abi3-manylinux_2_39_aarch64.whl": "2.7M",
+   "pyside6_pdf-6.12.1.140-cp310-abi3-manylinux_2_34_x86_64.whl": "2.7M",
+   "pyside6_pdf-6.12.1.140-cp310-abi3-macosx_14_0_universal2.whl": "8.3M",
    "pyside6_pdf-6.12.0.140-cp310-abi3-win_arm64.whl": "2.6M",
    "pyside6_pdf-6.12.0.140-cp310-abi3-win_amd64.whl": "2.8M",
    "pyside6_pdf-6.12.0.140-cp310-abi3-manylinux_2_39_aarch64.whl": "2.7M",
@@ -5280,6 +5320,11 @@
    "pyside6_pdf-6.12.0.140-cp310-abi3-macosx_14_0_universal2.whl": "8.2M"
   },
   "pyside6-examples/": {
+   "pyside6_examples-6.12.1-cp310-abi3-win_arm64.whl": "13M",
+   "pyside6_examples-6.12.1-cp310-abi3-win_amd64.whl": "13M",
+   "pyside6_examples-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "13M",
+   "pyside6_examples-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "13M",
+   "pyside6_examples-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "13M",
    "pyside6_examples-6.12.0-cp310-abi3-win_arm64.whl": "13M",
    "pyside6_examples-6.12.0-cp310-abi3-win_amd64.whl": "13M",
    "pyside6_examples-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "13M",
@@ -5395,6 +5440,11 @@
    "PySide6_Examples-6.6.1-cp38-abi3-macosx_11_0_universal2.whl": "11M"
   },
   "pyside6-essentials/": {
+   "pyside6_essentials-6.12.1-cp310-abi3-win_arm64.whl": "59M",
+   "pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl": "78M",
+   "pyside6_essentials-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "80M",
+   "pyside6_essentials-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "81M",
+   "pyside6_essentials-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "111M",
    "pyside6_essentials-6.12.0-cp310-abi3-win_arm64.whl": "59M",
    "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl": "78M",
    "pyside6_essentials-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "80M",
@@ -5577,6 +5627,11 @@
    "PySide6_Essentials-6.4.0-cp36-abi3-macosx_10_9_universal2.whl": "133M"
   },
   "pyside6-addons/": {
+   "pyside6_addons-6.12.1-cp310-abi3-win_arm64.whl": "34M",
+   "pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl": "39M",
+   "pyside6_addons-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl": "61M",
+   "pyside6_addons-6.12.1-cp310-abi3-manylinux_2_34_x86_64.whl": "57M",
+   "pyside6_addons-6.12.1-cp310-abi3-macosx_14_0_universal2.whl": "87M",
    "pyside6_addons-6.12.0-cp310-abi3-win_arm64.whl": "34M",
    "pyside6_addons-6.12.0-cp310-abi3-win_amd64.whl": "39M",
    "pyside6_addons-6.12.0-cp310-abi3-manylinux_2_39_aarch64.whl": "61M",
