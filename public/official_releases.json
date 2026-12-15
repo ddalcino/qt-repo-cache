@@ -237,6 +237,13 @@
  },
  "qtwebengine/": {
   "6.140/": {
+   "6.140.1/": {
+    "src/": {
+     "qtwebengine-everywhere-src-6.140.1.zip": "1.0G",
+     "qtwebengine-everywhere-src-6.140.1.tar.xz": "556M",
+     "md5sums.txt": "149"
+    }
+   },
    "6.140.0/": {
     "src/": {
      "qtwebengine-everywhere-src-6.140.0.zip": "1.0G",
