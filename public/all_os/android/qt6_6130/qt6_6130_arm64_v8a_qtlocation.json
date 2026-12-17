@@ -1,0 +1,18 @@
+{
+ "qt.qt6.6130.addons.qtlocation.android_arm64_v8a": {
+  "Name": "qt.qt6.6130.addons.qtlocation.android_arm64_v8a",
+  "DisplayName": "Qt Location",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.android_arm64_v8a",
+  "Dependencies": "qt.qt6.6130.android_arm64_v8a",
+  "Virtual": "true",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-MacOS-MacOS_15-Clang-Android-Android_ANY-ARM64.7z",
+  "CompressedSize": "552.4K",
+  "UncompressedSize": "3.8M",
+  "Operations": "\n   ",
+  "SHA1": "d740c9ecf06b0e970cb0ba93e571e3a31d6d66c2"
+ }
+}

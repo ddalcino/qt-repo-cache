@@ -1,0 +1,45 @@
+{
+ "qt.qt6.6130.doc.qtlocation": {
+  "Name": "qt.qt6.6130.doc.qtlocation",
+  "DisplayName": "Documentation for Qt 6.13.0 Location",
+  "Description": "Documentation for Qt 6.13.0 Location",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "SortingPriority": "1",
+  "DownloadableArchives": "qtlocation-documentation.zip",
+  "CompressedSize": "4.2M",
+  "UncompressedSize": "6.9M",
+  "Operations": "\n   ",
+  "SHA1": "c2f7aab8c182672296636309c5c0615efac75661"
+ },
+ "qt.qt6.6130.examples.qtlocation": {
+  "Name": "qt.qt6.6130.examples.qtlocation",
+  "DisplayName": "Examples for Qt 6.13.0 Location",
+  "Description": "Examples for Qt 6.13.0 Location",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "SortingPriority": "1",
+  "DownloadableArchives": "qtlocation-examples-6.13.0-beta1.7z",
+  "CompressedSize": "1.5M",
+  "UncompressedSize": "3.8M",
+  "Operations": "\n   ",
+  "SHA1": "6dcadf06ee7495c665a7aae6085763c73008f3c3"
+ },
+ "qt.qt6.6130.src.qtlocation": {
+  "Name": "qt.qt6.6130.src.qtlocation",
+  "DisplayName": "Sources for Qt Location",
+  "Description": "Qt Location Source Package for Qt 6.13.0",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "AutoDependOn": "qt.qt6.6130.src",
+  "SortingPriority": "10",
+  "DownloadableArchives": "qtlocation-everywhere-src-6.13.0-beta1.zip",
+  "CompressedSize": "4.4M",
+  "UncompressedSize": "14.5M",
+  "Operations": "\n   ",
+  "SHA1": "222eea433c3956014533677a89973aa0971e6ee8"
+ }
+}

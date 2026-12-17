@@ -1,0 +1,45 @@
+{
+ "qt.qt6.6130.doc.qt3d": {
+  "Name": "qt.qt6.6130.doc.qt3d",
+  "DisplayName": "Documentation for Qt 6.13.0 Qt 3D",
+  "Description": "Documentation for Qt 6.13.0 Qt 3D",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "SortingPriority": "1",
+  "DownloadableArchives": "qt3d-documentation.zip",
+  "CompressedSize": "7.5M",
+  "UncompressedSize": "20.0M",
+  "Operations": "\n   ",
+  "SHA1": "4a4e2549bb455bb8acecdaccf5d894bb28fdf5cf"
+ },
+ "qt.qt6.6130.examples.qt3d": {
+  "Name": "qt.qt6.6130.examples.qt3d",
+  "DisplayName": "Examples for Qt 6.13.0 3D",
+  "Description": "Examples for Qt 6.13.0 3D",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "SortingPriority": "1",
+  "DownloadableArchives": "qt3d-examples-6.13.0-beta1.7z",
+  "CompressedSize": "57.5M",
+  "UncompressedSize": "65.0M",
+  "Operations": "\n   ",
+  "SHA1": "f4ca7ea550cf526bab9696178ff7b0db5da5dffb"
+ },
+ "qt.qt6.6130.src.qt3d": {
+  "Name": "qt.qt6.6130.src.qt3d",
+  "DisplayName": "Sources for Qt 3D (Deprecated)",
+  "Description": "Qt 3D Source Package for Qt 6.13.0.<br><br>Qt 3D in Qt 6.13 is deprecated.",
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "Virtual": "true",
+  "AutoDependOn": "qt.qt6.6130.src",
+  "SortingPriority": "10",
+  "DownloadableArchives": "qt3d-everywhere-src-6.13.0-beta1.zip",
+  "CompressedSize": "143.6M",
+  "UncompressedSize": "178.6M",
+  "Operations": "\n   ",
+  "SHA1": "6ef1f757938c1b32183f3a2370053b5e1a43ea4f"
+ }
+}

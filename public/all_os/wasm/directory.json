@@ -20,6 +20,8 @@
   "qt6_6120/qt6_6120_wasm_singlethread",
   "qt6_6121/qt6_6121_wasm_multithread",
   "qt6_6121/qt6_6121_wasm_singlethread",
+  "qt6_6130/qt6_6130_wasm_multithread",
+  "qt6_6130/qt6_6130_wasm_singlethread",
   "qt6_670_wasm_multithread",
   "qt6_670_wasm_singlethread",
   "qt6_671_wasm_multithread",

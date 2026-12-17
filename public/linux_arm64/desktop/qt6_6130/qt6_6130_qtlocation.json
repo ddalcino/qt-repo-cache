@@ -1,0 +1,35 @@
+{
+ "qt.qt6.6130.addons.qtlocation.debug_information.linux_gcc_arm64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.debug_information.linux_gcc_arm64",
+  "DisplayName": "Qt Location debug information for GCC 64-bit",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "SortingPriority": null,
+  "Dependencies": "qt.qt6.6130.addons.qtlocation",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.addons.qtlocation.debug_information, qt.qt6.6130.linux_gcc_arm64",
+  "Virtual": "true",
+  "DownloadableArchives": "qtlocation-Linux-Ubuntu_24_04-GCC-Linux-Ubuntu_24_04-AARCH64-debug-symbols.7z",
+  "CompressedSize": "22.0M",
+  "UncompressedSize": "89.8M",
+  "Operations": "\n   ",
+  "SHA1": "5d645795a675e3e361ed3d98e88419f7f20cc438"
+ },
+ "qt.qt6.6130.addons.qtlocation.linux_gcc_arm64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.linux_gcc_arm64",
+  "DisplayName": "Qt Location for Linux arm64",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.linux_gcc_arm64",
+  "Dependencies": "qt.qt6.6130.linux_gcc_arm64",
+  "Virtual": "true",
+  "Script": "installscript.qs",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-Linux-Ubuntu_24_04-GCC-Linux-Ubuntu_24_04-AARCH64.7z",
+  "CompressedSize": "662.6K",
+  "UncompressedSize": "4.3M",
+  "Operations": "\n   ",
+  "SHA1": "03b3c5ccbb18433f7f926719ab487367de8bdeb4"
+ }
+}

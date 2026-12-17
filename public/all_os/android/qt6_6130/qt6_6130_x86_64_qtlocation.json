@@ -1,0 +1,18 @@
+{
+ "qt.qt6.6130.addons.qtlocation.android_x86_64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.android_x86_64",
+  "DisplayName": "Qt Location",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.android_x86_64",
+  "Dependencies": "qt.qt6.6130.android_x86_64",
+  "Virtual": "true",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-Linux-RHEL_9_6-Clang-Android-Android_ANY-X86_64.7z",
+  "CompressedSize": "575.0K",
+  "UncompressedSize": "3.8M",
+  "Operations": "\n   ",
+  "SHA1": "eae7d10c1c27e17ed3109d5c689acb1b5040d2e9"
+ }
+}
