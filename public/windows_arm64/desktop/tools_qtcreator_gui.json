@@ -1,46 +1,46 @@
 {
  "qt.tools.qtcreator_gui": {
   "Name": "qt.tools.qtcreator_gui",
-  "DisplayName": "Qt Creator 21.0.0",
+  "DisplayName": "Qt Creator 21.0.1",
   "Description": "IDE for Qt application development",
-  "Version": "21.0.0-0-202611201111",
-  "ReleaseDate": "2026-11-20",
+  "Version": "21.0.1-0-202612150930",
+  "ReleaseDate": "2026-12-15",
   "Script": "installscript.qs",
   "Dependencies": null,
   "SortingPriority": "1000",
   "TreeName": "developertools.qtcreator.release_node",
   "DownloadableArchives": "qtcreator_windows_arm64.7z, wininterrupt64_windows_arm64.7z",
-  "CompressedSize": "148.3M",
-  "UncompressedSize": "795.5M",
+  "CompressedSize": "149.5M",
+  "UncompressedSize": "800.6M",
   "UserInterfaces": "associatecommonfiletypesform.ui,launchqtcreatorcheckboxform.ui",
   "Translations": "de.qm,pt.qm,zh.qm,ar.qm,ja.qm,ko.qm,fr.qm,ru.qm,es.qm",
   "Operations": "\n   ",
-  "SHA1": "0c2644d2ff373a5beed820c8acfc2c692b0666ee",
+  "SHA1": "f16cddf915c7c9582f5877e0f1069615d1240468",
   "ArchiveSizes": {
    "wininterrupt64_windows_arm64.7z": "31K",
-   "qtcreator_windows_arm64.7z": "148M"
+   "qtcreator_windows_arm64.7z": "149M"
   }
  },
  "qt.tools.qtcreator_gui.telemetry": {
   "Name": "qt.tools.qtcreator_gui.telemetry",
   "DisplayName": "Qt Telemetry plugin",
   "Description": "Collects pseudonymous data from Qt Creator",
-  "Version": "21.0.0-0-202611201111",
-  "ReleaseDate": "2026-11-20",
+  "Version": "21.0.1-0-202612150930",
+  "ReleaseDate": "2026-12-15",
   "Virtual": "true",
   "AutoDependOn": "qt.tools.qtcreator_gui",
-  "CompressedSize": "173.6K",
+  "CompressedSize": "173.7K",
   "UncompressedSize": "1.1M",
   "DownloadableArchives": "plugin-telemetry_windows_arm64.7z",
   "Operations": "\n   ",
-  "SHA1": "93f923320270076220394fcda88d708a06601d4c"
+  "SHA1": "450cb12e13965e520f2386af5aa82ce208e9d897"
  },
  "qt.tools.qtcreatorcdbext": {
   "Name": "qt.tools.qtcreatorcdbext",
   "DisplayName": "CDB Debugger Support",
   "Description": "CDB Debugger support for Qt Creator",
-  "Version": "21.0.0-0-202611201111",
-  "ReleaseDate": "2026-11-20",
+  "Version": "21.0.1-0-202612150930",
+  "ReleaseDate": "2026-12-15",
   "Dependencies": "qt.tools.qtcreator_gui,qt.license.python",
   "SortingPriority": "999",
   "Script": "installscript.qs",
@@ -49,34 +49,34 @@
   "CompressedSize": "35.8M",
   "UncompressedSize": "124.2M",
   "Operations": "\n   ",
-  "SHA1": "2e7ce848b75d54fa8305574b3e55a61697b99fb7"
+  "SHA1": "70fb8f7a33fd069c8c5d2e16348e8c70ecc1bd9f"
  },
  "qt.tools.qtcreatordbg": {
   "Name": "qt.tools.qtcreatordbg",
   "DisplayName": "Debug Symbols",
   "Description": "Additional symbol files required to debug Qt Creator",
-  "Version": "21.0.0-0-202611201111",
-  "ReleaseDate": "2026-11-20",
+  "Version": "21.0.1-0-202612150930",
+  "ReleaseDate": "2026-12-15",
   "SortingPriority": "994",
   "TreeName": "developertools.qtcreator.debug_symbols",
   "DownloadableArchives": "qtcreator-debug.7z",
-  "CompressedSize": "471.0M",
+  "CompressedSize": "471.3M",
   "UncompressedSize": "3.4G",
   "Operations": "\n   ",
-  "SHA1": "bac2887a3bb9cb5b68398c0e88eca788de8c8b7d"
+  "SHA1": "c68fa06305921b04da1e8beee21dff5d4b38e85e"
  },
  "qt.tools.qtcreatordev": {
   "Name": "qt.tools.qtcreatordev",
   "DisplayName": "Plugin Development",
   "Description": "Headers and libs required to develop additional plugins",
-  "Version": "21.0.0-0-202611201111",
-  "ReleaseDate": "2026-11-20",
+  "Version": "21.0.1-0-202612150930",
+  "ReleaseDate": "2026-12-15",
   "SortingPriority": "990",
   "TreeName": "developertools.qtcreator.plugin_development",
   "DownloadableArchives": "qtcreator_dev.7z",
   "CompressedSize": "13.0M",
   "UncompressedSize": "132.8M",
   "Operations": "\n   ",
-  "SHA1": "8702c3f2cb70daf87c7de90ce5d7092926831405"
+  "SHA1": "baea9e12f8e2ec9b69e710aeafd4cfee5e90e508"
  }
 }

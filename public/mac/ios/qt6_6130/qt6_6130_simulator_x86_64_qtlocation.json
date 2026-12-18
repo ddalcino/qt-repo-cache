@@ -1,0 +1,18 @@
+{
+ "qt.qt6.6130.addons.qtlocation.ios_simulator_x86_64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.ios_simulator_x86_64",
+  "DisplayName": "Qt Location for iOS Simulator (Intel)",
+  "Description": null,
+  "Version": "6.13.0-0-202612150921",
+  "ReleaseDate": "2026-12-15",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.qtforios.simulator_x86_64",
+  "Dependencies": "qt.qt6.6130.qtforios.simulator_x86_64",
+  "Virtual": "true",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-MacOS-MacOS_26-Clang-IOS-IOS_ANY-X86_64-Simulator.7z",
+  "CompressedSize": "31.6M",
+  "UncompressedSize": "243.8M",
+  "Operations": "\n   ",
+  "SHA1": "1e5ce1724a06ee1512d57a218d5ed8fca68efa84"
+ }
+}

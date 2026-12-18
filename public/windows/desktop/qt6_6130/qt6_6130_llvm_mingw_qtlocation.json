@@ -1,0 +1,35 @@
+{
+ "qt.qt6.6130.addons.qtlocation.debug_information.win64_llvm_mingw": {
+  "Name": "qt.qt6.6130.addons.qtlocation.debug_information.win64_llvm_mingw",
+  "DisplayName": "Qt Location debug information for llvm-mingw 22.1.7 64-bit with clang compiler",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "SortingPriority": null,
+  "Dependencies": "qt.qt6.6130.addons.qtlocation",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.addons.qtlocation.debug_information, qt.qt6.6130.win64_llvm_mingw",
+  "Virtual": "true",
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_24H2-Clang-Windows-Windows_11_24H2-X86_64-debug-symbols.7z",
+  "CompressedSize": "16.2M",
+  "UncompressedSize": "135.3M",
+  "Operations": "\n   ",
+  "SHA1": "b6d3021441d2e729d9572f021bb3aa54861d1a95"
+ },
+ "qt.qt6.6130.addons.qtlocation.win64_llvm_mingw": {
+  "Name": "qt.qt6.6130.addons.qtlocation.win64_llvm_mingw",
+  "DisplayName": "Qt Location for llvm-mingw 22.1.7 64-bit with clang compiler",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.win64_llvm_mingw",
+  "Dependencies": "qt.qt6.6130.win64_llvm_mingw",
+  "Virtual": "true",
+  "Script": "installscript.qs",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_24H2-Clang-Windows-Windows_11_24H2-X86_64.7z",
+  "CompressedSize": "616.4K",
+  "UncompressedSize": "4.6M",
+  "Operations": "\n   ",
+  "SHA1": "a881555d4333310eef9b84c1c53c692f918b94c9"
+ }
+}

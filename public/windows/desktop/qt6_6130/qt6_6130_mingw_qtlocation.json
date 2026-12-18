@@ -1,0 +1,35 @@
+{
+ "qt.qt6.6130.addons.qtlocation.debug_information.win64_mingw": {
+  "Name": "qt.qt6.6130.addons.qtlocation.debug_information.win64_mingw",
+  "DisplayName": "Qt Location debug information for MinGW 15.1.0 64-bit",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "SortingPriority": null,
+  "Dependencies": "qt.qt6.6130.addons.qtlocation",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.addons.qtlocation.debug_information, qt.qt6.6130.win64_mingw",
+  "Virtual": "true",
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64-debug-symbols.7z",
+  "CompressedSize": "26.8M",
+  "UncompressedSize": "160.5M",
+  "Operations": "\n   ",
+  "SHA1": "8ea78d340c03730493ef699737d2d1bd9f2fff5a"
+ },
+ "qt.qt6.6130.addons.qtlocation.win64_mingw": {
+  "Name": "qt.qt6.6130.addons.qtlocation.win64_mingw",
+  "DisplayName": "Qt Location for MinGW 15.1.0 64-bit",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.win64_mingw",
+  "Dependencies": "qt.qt6.6130.win64_mingw",
+  "Virtual": "true",
+  "Script": "installscript.qs",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z",
+  "CompressedSize": "762.0K",
+  "UncompressedSize": "6.2M",
+  "Operations": "\n   ",
+  "SHA1": "e8a695cc4c61e6c4a4546fd62c80ee32decae7ae"
+ }
+}

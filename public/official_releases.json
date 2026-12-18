@@ -328,6 +328,69 @@
    "md5sums.txt": "713"
   },
   "21.0/": {
+   "21.0.1/": {
+    "installer_source/": {
+     "windows_x64/": {
+      "wininterrupt.7z": "32K",
+      "sdktool.7z": "1.1M",
+      "qtcreatorcdbext.7z": "35M",
+      "qtcreator_dev.7z": "13M",
+      "qtcreator.7z": "166M",
+      "qtcreator-debug.7z": "474M",
+      "md5sums.txt": "299"
+     },
+     "windows_arm64/": {
+      "wininterrupt.7z": "31K",
+      "sdktool.7z": "876K",
+      "qtcreatorcdbext.7z": "31M",
+      "qtcreator_dev.7z": "13M",
+      "qtcreator.7z": "143M",
+      "qtcreator-debug.7z": "461M",
+      "md5sums.txt": "299"
+     },
+     "mac_x64/": {
+      "sdktool.7z": "1.6M",
+      "qtcreator_dev.7z": "27M",
+      "qtcreator.7z": "227M",
+      "qtcreator-signed.7z": "231M",
+      "qtcreator-debug.7z": "781M",
+      "md5sums.txt": "250"
+     },
+     "linux_x64/": {
+      "sdktool.7z": "1.2M",
+      "qtcreator_dev.7z": "21M",
+      "qtcreator.7z": "170M",
+      "qtcreator-debug.7z": "728M",
+      "md5sums.txt": "196"
+     },
+     "linux_arm64/": {
+      "sdktool.7z": "1.1M",
+      "qtcreator_dev.7z": "21M",
+      "qtcreator.7z": "164M",
+      "qtcreator-debug.7z": "861M",
+      "md5sums.txt": "196"
+     },
+     "jsonschemas/": {
+      "project.json": "6.1K",
+      "md5sums.txt": "47"
+     }
+    },
+    "cpack_experimental/": {
+     "qtcreator-opensource-linux-x86_64-21.0.1.deb": "157M",
+     "qtcreator-opensource-linux-arm64-21.0.1.deb": "145M",
+     "md5sums.txt": "157"
+    },
+    "qt-creator-opensource-windows-x86_64-21.0.1.exe": "394M",
+    "qt-creator-opensource-windows-arm64-21.0.1.exe": "316M",
+    "qt-creator-opensource-src-21.0.1.zip": "64M",
+    "qt-creator-opensource-src-21.0.1.tar.xz": "39M",
+    "qt-creator-opensource-src-21.0.1.tar.gz": "52M",
+    "qt-creator-opensource-mac-universal-21.0.1_installer.dmg": "337M",
+    "qt-creator-opensource-mac-universal-21.0.1.dmg": "403M",
+    "qt-creator-opensource-linux-x86_64-21.0.1.run": "264M",
+    "qt-creator-opensource-linux-arm64-21.0.1.run": "255M",
+    "md5sums.txt": "713"
+   },
    "21.0.0/": {
     "installer_source/": {
      "windows_x64/": {
@@ -2565,6 +2628,18 @@
   }
  },
  "qbs/": {
+  "3.4.1/": {
+   "sha256sums.txt": "718",
+   "qbs.3.4.1.nupkg": "24K",
+   "qbs-windows-x86_64-3.4.1.zip": "16M",
+   "qbs-src-3.4.1.zip": "8.6M",
+   "qbs-src-3.4.1.tar.gz": "5.7M",
+   "qbs-macos-x86_64-3.4.1.tar.gz": "28M",
+   "qbs-macos-arm64-3.4.1.tar.gz": "27M",
+   "qbs-linux-x86_64-3.4.1.tar.gz": "32M",
+   "md5sums.txt": "462",
+   "changes-3.4.1.md": "294"
+  },
   "3.4.0/": {
    "sha256sums.txt": "718",
    "qbs.3.4.0.nupkg": "24K",

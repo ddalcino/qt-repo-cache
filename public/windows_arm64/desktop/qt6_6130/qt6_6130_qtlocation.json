@@ -1,0 +1,34 @@
+{
+ "qt.qt6.6130.addons.qtlocation.debug_information.win64_msvc2022_arm64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.debug_information.win64_msvc2022_arm64",
+  "DisplayName": "Qt Location debug information for MSVC 2022 ARM64",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "SortingPriority": null,
+  "Dependencies": "qt.qt6.6130.addons.qtlocation",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.addons.qtlocation.debug_information, qt.qt6.6130.win64_msvc2022_arm64",
+  "Virtual": "true",
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-AARCH64-debug-symbols.7z",
+  "CompressedSize": "14.5M",
+  "UncompressedSize": "103.2M",
+  "Operations": "\n   ",
+  "SHA1": "d780552f6c8d3bdf8386cf08a395699269495b8f"
+ },
+ "qt.qt6.6130.addons.qtlocation.win64_msvc2022_arm64": {
+  "Name": "qt.qt6.6130.addons.qtlocation.win64_msvc2022_arm64",
+  "DisplayName": "Qt Location for MSVC 2022 ARM64",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qtlocation, qt.qt6.6130.win64_msvc2022_arm64",
+  "Dependencies": "qt.qt6.6130.win64_msvc2022_arm64",
+  "Virtual": "true",
+  "SortingPriority": null,
+  "DownloadableArchives": "qtlocation-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-AARCH64.7z",
+  "CompressedSize": "1.5M",
+  "UncompressedSize": "16.6M",
+  "Operations": "\n   ",
+  "SHA1": "43b3350d93a98ec4a5a08aa4f7c41edaa62f627e"
+ }
+}

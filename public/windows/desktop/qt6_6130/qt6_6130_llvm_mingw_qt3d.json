@@ -1,0 +1,35 @@
+{
+ "qt.qt6.6130.addons.qt3d.debug_information.win64_llvm_mingw": {
+  "Name": "qt.qt6.6130.addons.qt3d.debug_information.win64_llvm_mingw",
+  "DisplayName": "Qt 3D module debug information for llvm-mingw 22.1.7 64-bit with clang compiler",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "SortingPriority": null,
+  "Dependencies": "qt.qt6.6130.addons.qt3d",
+  "AutoDependOn": "qt.qt6.6130.addons.qt3d, qt.qt6.6130.addons.qt3d.debug_information, qt.qt6.6130.win64_llvm_mingw",
+  "Virtual": "true",
+  "DownloadableArchives": "qt3d-Windows-Windows_11_24H2-Clang-Windows-Windows_11_24H2-X86_64-debug-symbols.7z",
+  "CompressedSize": "83.0M",
+  "UncompressedSize": "717.3M",
+  "Operations": "\n   ",
+  "SHA1": "0478913be5f76c9411400ecd52ef8d1f86523a1e"
+ },
+ "qt.qt6.6130.addons.qt3d.win64_llvm_mingw": {
+  "Name": "qt.qt6.6130.addons.qt3d.win64_llvm_mingw",
+  "DisplayName": "Qt 3D for llvm-mingw 22.1.7 64-bit with clang compiler",
+  "Description": null,
+  "Version": "6.13.0-0-202612141029",
+  "ReleaseDate": "2026-12-14",
+  "AutoDependOn": "qt.qt6.6130.addons.qt3d, qt.qt6.6130.win64_llvm_mingw",
+  "Dependencies": "qt.qt6.6130.win64_llvm_mingw",
+  "Virtual": "true",
+  "Script": "installscript.qs",
+  "SortingPriority": null,
+  "DownloadableArchives": "qt3d-Windows-Windows_11_24H2-Clang-Windows-Windows_11_24H2-X86_64.7z",
+  "CompressedSize": "3.1M",
+  "UncompressedSize": "22.7M",
+  "Operations": "\n   ",
+  "SHA1": "535678e861f46c76343ad058733025e0b2c27e7a"
+ }
+}

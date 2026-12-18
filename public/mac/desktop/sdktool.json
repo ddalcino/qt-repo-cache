@@ -3,8 +3,8 @@
   "Name": "qt.tools.qtcreator",
   "DisplayName": "SDKTool",
   "Description": "SDKTool",
-  "Version": "21.0.0-0-202611230248",
-  "ReleaseDate": "2026-11-23",
+  "Version": "21.0.1-0-202612170248",
+  "ReleaseDate": "2026-12-17",
   "Script": "installscript.qs",
   "Virtual": "true",
   "ForcedInstallation": "true",
@@ -12,6 +12,6 @@
   "CompressedSize": "1.6M",
   "UncompressedSize": "7.2M",
   "Operations": "\n   ",
-  "SHA1": "790fd993e8c2fbc9607787ae3b161afcd003bc2d"
+  "SHA1": "08d494d705f3cf20917df955b9d7a8043aca81e7"
  }
 }
