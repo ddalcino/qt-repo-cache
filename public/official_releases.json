@@ -1782,6 +1782,8 @@
      "md5sums.txt": "129"
     }
    },
+   "CVE-2026-134946-qtbase-6.12-0002.diff": "2.2K",
+   "CVE-2026-134946-qtbase-6.12-0001.diff": "4.6K",
    "CVE-2026-131915-qtbase-6.12.zip": "25K",
    "CVE-2026-124650-qtbase-6.12.diff": "16K",
    "CVE-2026-123706-qtdeclarative-6.12.diff": "4.4K",
@@ -2180,6 +2182,8 @@
      "md5sums.txt": "129"
     }
    },
+   "CVE-2026-134946-qtbase-6.11-0002.diff": "2.2K",
+   "CVE-2026-134946-qtbase-6.11-0001.diff": "4.7K",
    "CVE-2026-131915-qtbase-6.11.zip": "26K",
    "CVE-2026-124650-qtbase-6.11.diff": "16K",
    "CVE-2026-123706-qtdeclarative-6.11.diff": "4.5K",
